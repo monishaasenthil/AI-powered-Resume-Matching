@@ -1,0 +1,16 @@
+John Doe
+Senior AI Engineer
+
+EXPERIENCE
+• 5 years of experience in machine learning and artificial intelligence
+• Led team of 8 developers in implementing ML solutions
+• Developed predictive models with 95% accuracy
+
+EDUCATION
+• Master of Science in Computer Science - Stanford University - 2020
+• Bachelor of Science in Computer Engineering - MIT - 2018
+
+SKILLS
+• Programming Languages: Python, Java, C++, JavaScript
+• Machine Learning: TensorFlow, PyTorch, Scikit-learn
+• Tools: AWS, Docker, Git, Jupyter Notebook

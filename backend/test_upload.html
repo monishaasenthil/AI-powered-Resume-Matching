@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Resume Upload</title>
+</head>
+<body>
+    <h2>Test Resume Upload API</h2>
+    <form action="http://127.0.0.1:8000/api/upload/" method="post" enctype="multipart/form-data">
+        <input type="file" name="file" accept=".txt,.pdf,.docx" required>
+        <button type="submit">Upload Resume</button>
+    </form>
+</body>
+</html>
